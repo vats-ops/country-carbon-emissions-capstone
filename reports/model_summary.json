@@ -1,6 +1,7 @@
 {
     "best_model": "Random Forest",
     "mae": 0.450229703005788,
+    "baseline_mae": 3.8132719228572154,
     "train_rows": 3110,
     "test_rows": 660,
     "train_years": "2000-2018",
